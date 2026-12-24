@@ -187,6 +187,54 @@ const webProjects: Project[] = [
 
     github: "https://github.com/wirap116206-code/event-app-FE",
   },
+  {
+    title: "Pixora",
+    description:
+      "Pixora is a personal photo gallery application designed to store, organize, and preserve your precious memories in one place. Keep your favorite moments safe, revisit your beautiful memories, and make every picture last forever.",
+
+    images: [
+      "/pixora/pix1.jpeg",
+      "/pixora/pix2.jpeg",
+      "/pixora/pix3.jpeg",
+      "/pixora/pix4.jpeg",
+      "/pixora/pix5.jpeg",
+      "/pixora/pix6.jpeg",
+    ],
+
+    technologies: [
+      "Next.js",
+      "Gin",
+      "TypeScript",
+      "Golang",
+      "Tailwind CSS",
+      "PostgreSQL",
+      "shadcn",
+    ],
+
+    github: "https://github.com/wirap116206-code/FE-Pixora-next",
+  },
+  {
+    title: "Blogex",
+    description:
+      "Blogex is a modern blogging platform designed to share ideas, express thoughts, and publish stories with the world. Create engaging articles, explore interesting content, and connect with readers through meaningful words.",
+
+    images: [
+      "/blogex/blo1.jpeg",
+      "/blogex/blo2.jpeg",
+      "/blogex/blo3.jpeg",
+      "/blogex/blo4.jpeg",
+      "/blogex/blo5.jpeg",
+      "/blogex/blo6.jpeg",
+      "/blogex/blo7.jpeg",
+      "/blogex/blo8.jpeg",
+      "/blogex/blo9.jpeg",
+      "/blogex/blo10.jpeg",
+    ],
+
+    technologies: ["Laravel", "PHP", "TailwindCSS", "DaisyUI"],
+
+    github: "https://github.com/wirap116206-code/Blogex",
+  },
 ];
 
 const mobileProjects: Project[] = [
@@ -278,6 +326,28 @@ const mobileProjects: Project[] = [
     ],
 
     github: "https://github.com/rickGum/FE-chat-app-mobile",
+  },
+   {
+    title: "Pixora",
+    description:
+      "Pixora is a personal photo gallery application designed to store, organize, and preserve your precious memories in one place. Keep your favorite moments safe, revisit your beautiful memories, and make every picture last forever.",
+
+    images: [
+      "/pixoram/pi1.jpeg",
+      "/pixoram/pi2.jpeg",
+      "/pixoram/pi3.jpeg",
+      "/pixoram/pi4.jpeg",
+      "/pixoram/pi5.jpeg",
+      "/pixoram/pi6.jpeg",
+    ],
+
+    technologies: [
+      "React Native",
+      "Expo",
+      "TypeScript",
+    ],
+
+    github: "https://github.com/wirap116206-code/Mobile-Pixora-RN",
   },
 ];
 

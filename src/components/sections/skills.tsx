@@ -1,3 +1,4 @@
+
 import {
   SiCss,
   SiExpress,
@@ -17,6 +18,9 @@ import {
   SiGo,
   SiGin,
   SiDocker,
+  SiPhp,
+  SiLaravel,
+  SiNestjs,
 } from "react-icons/si";
 import { VscVscode } from "react-icons/vsc";
 
@@ -29,6 +33,7 @@ const skillCategories = [
       { name: "CSS", icon: SiCss },
       { name: "JavaScript", icon: SiJavascript },
       { name: "TypeScript", icon: SiTypescript },
+      { name: "PHP", icon: SiPhp },
       { name: "Golang", icon: SiGo },
     ],
   },
@@ -38,6 +43,8 @@ const skillCategories = [
     skills: [
       { name: "Tailwind CSS", icon: SiTailwindcss },
       { name: "Express.js", icon: SiExpress },
+      { name: "Nest.js", icon: SiNestjs },
+      { name: "Laravel", icon: SiLaravel },
       { name: "React", icon: SiReact },
       { name: "Next.js", icon: SiNextdotjs },
       { name: "React Native", icon: SiReact },
@@ -134,7 +141,7 @@ export function Skills() {
                       </div>
 
                       {/* Skill Name */}
-                      <span className="min-w-0 whitespace-normal break-words text-sm font-medium leading-5">
+                      <span className="min-w-0 whitespace-normal wrap-break-words text-sm font-medium leading-5">
                         {skill.name}
                       </span>
                     </div>
